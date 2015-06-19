@@ -6,3 +6,4 @@ Developers:
 * Andy Shi (andyshi12)
 * Deep (hermes95)
 * Jasmine Herbert (jherbbb) (probably iOS)
+* Shane DeWael (shanedeweal)
